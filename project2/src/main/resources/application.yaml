@@ -1,0 +1,29 @@
+spring:
+  config:
+    name: project2
+  datasource:
+      url: jdbc:postgresql://localhost:5433/project2
+      username: postgres
+      password: 1
+      driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  session:
+    timeout: 3m
+
+server:
+  port: 8888
+  servlet:
+    session:
+      timeout: 3m  # таймаут неактивности (idle)
+
+
+
+
